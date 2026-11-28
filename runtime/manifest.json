@@ -6,10 +6,10 @@
       "version" : "v1.0.35"
    },
    "cpm" : {
-      "commit" : "ea08d4b1f050b4defe889068526cf997d5e77964",
-      "sha256" : "2f85dea9272722d518297a3baa13a85ac7a9bbb18c0b529bd29eb7ccbf23c734",
-      "source" : "https://raw.githubusercontent.com/skaji/cpm/ea08d4b1f050b4defe889068526cf997d5e77964/cpm",
-      "version" : "v1.1.6"
+      "commit" : "bcd4a1072bea4b21f8424eca574b81f627ccd18b",
+      "sha256" : "0000000000000000000000000000000000000000000000000000000000000000",
+      "source" : "https://raw.githubusercontent.com/skaji/cpm/bcd4a1072bea4b21f8424eca574b81f627ccd18b/cpm",
+      "version" : "v1.1.7"
    },
    "minilla" : {
       "version" : "v3.3.2"
