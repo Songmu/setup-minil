@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.5](https://github.com/Songmu/setup-minil/compare/v0.0.4...v0.0.5) - 2026-11-28
+
+- Update dependency Minilla to v3.3.2 by @renovate[bot] in https://github.com/Songmu/setup-minil/pull/26
+- Update dependency skaji/cpm to v1.1.6 by @renovate[bot] in https://github.com/Songmu/setup-minil/pull/32
+- Bump actions/upload-artifact from 7.0.1 to 7.0.2 by @dependabot[bot] in https://github.com/Songmu/setup-minil/pull/30
+- Bump actions/download-artifact from 8.0.1 to 8.0.2 by @dependabot[bot] in https://github.com/Songmu/setup-minil/pull/29
+
 ## [v0.0.4](https://github.com/Songmu/setup-minil/compare/v0.0.3...v0.0.4) - 2026-10-06
 
 - Handle Minilla version output on stderr by @Songmu in https://github.com/Songmu/setup-minil/pull/24
